@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# ROS2 colcon
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# YOLO / OpenVINO models
+*.pt
+*.onnx
+*_openvino_model/
+
+# Config with secrets
+config/secrets.yaml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

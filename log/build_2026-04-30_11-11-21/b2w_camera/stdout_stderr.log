@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing b2w_camera.egg-info/PKG-INFO
+writing dependency_links to b2w_camera.egg-info/dependency_links.txt
+writing entry points to b2w_camera.egg-info/entry_points.txt
+writing requirements to b2w_camera.egg-info/requires.txt
+writing top-level names to b2w_camera.egg-info/top_level.txt
+reading manifest file 'b2w_camera.egg-info/SOURCES.txt'
+writing manifest file 'b2w_camera.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/adam/b2w_patrol/ros2_ws/install/b2w_camera/lib/python3.10/site-packages/b2w-camera.egg-link (link to .)
+Installing rtsp_camera_node script to /home/adam/b2w_patrol/ros2_ws/install/b2w_camera/lib/b2w_camera
+Installing webcam_node script to /home/adam/b2w_patrol/ros2_ws/install/b2w_camera/lib/b2w_camera
+
+Installed /home/adam/b2w_patrol/ros2_ws/build/b2w_camera
+running symlink_data

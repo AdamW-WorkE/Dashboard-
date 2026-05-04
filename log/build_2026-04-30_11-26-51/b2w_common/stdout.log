@@ -1,0 +1,14 @@
+running develop
+running egg_info
+writing b2w_common.egg-info/PKG-INFO
+writing dependency_links to b2w_common.egg-info/dependency_links.txt
+writing entry points to b2w_common.egg-info/entry_points.txt
+writing requirements to b2w_common.egg-info/requires.txt
+writing top-level names to b2w_common.egg-info/top_level.txt
+reading manifest file 'b2w_common.egg-info/SOURCES.txt'
+writing manifest file 'b2w_common.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/adam/b2w_patrol/ros2_ws/install/b2w_common/lib/python3.10/site-packages/b2w-common.egg-link (link to .)
+
+Installed /home/adam/b2w_patrol/ros2_ws/build/b2w_common
+running symlink_data

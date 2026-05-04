@@ -1,0 +1,18 @@
+[1.479s] Invoking command in '/home/adam/b2w_patrol/ros2_ws/build/b2w_camera': PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/adam/b2w_patrol/ros2_ws/build/b2w_camera/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/adam/b2w_patrol/ros2_ws/install/b2w_camera/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/adam/b2w_patrol/ros2_ws/build/b2w_camera/build --no-deps symlink_data
+[1.777s] running develop
+[1.959s] running egg_info
+[1.959s] writing b2w_camera.egg-info/PKG-INFO
+[1.959s] writing dependency_links to b2w_camera.egg-info/dependency_links.txt
+[1.959s] writing entry points to b2w_camera.egg-info/entry_points.txt
+[1.960s] writing requirements to b2w_camera.egg-info/requires.txt
+[1.960s] writing top-level names to b2w_camera.egg-info/top_level.txt
+[1.961s] reading manifest file 'b2w_camera.egg-info/SOURCES.txt'
+[1.962s] writing manifest file 'b2w_camera.egg-info/SOURCES.txt'
+[1.963s] running build_ext
+[1.963s] Creating /home/adam/b2w_patrol/ros2_ws/install/b2w_camera/lib/python3.10/site-packages/b2w-camera.egg-link (link to .)
+[1.964s] Installing rtsp_camera_node script to /home/adam/b2w_patrol/ros2_ws/install/b2w_camera/lib/b2w_camera
+[1.964s] Installing webcam_node script to /home/adam/b2w_patrol/ros2_ws/install/b2w_camera/lib/b2w_camera
+[1.964s] 
+[1.965s] Installed /home/adam/b2w_patrol/ros2_ws/build/b2w_camera
+[1.965s] running symlink_data
+[2.000s] Invoked command in '/home/adam/b2w_patrol/ros2_ws/build/b2w_camera' returned '0': PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/adam/b2w_patrol/ros2_ws/build/b2w_camera/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/adam/b2w_patrol/ros2_ws/install/b2w_camera/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/adam/b2w_patrol/ros2_ws/build/b2w_camera/build --no-deps symlink_data
